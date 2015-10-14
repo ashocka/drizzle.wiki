@@ -1,3 +1,7 @@
+# Resources Used
+* Reddit's API (used subs: /r/CozyPlaces, coming soon: */r/darkjazz, /r/melancholymusic, /r/DirgeMusic, /r/GloomyPhotos, /r/raining*)
+* [Backstretch jQuery plugin](https://github.com/srobbin/jquery-backstretch)
+
 # Ideas for future
 
 * Playing music through Youtube with suggestions from /r/jazznoir
